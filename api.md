@@ -59,3 +59,122 @@
   }
 }
 ```
+
+##分类
+
+####分类列表
+`GET /api/categories`
+
+##### 参数
+| Key | Required | Type | Description  |
+| :-: |:-:| :-:|:-:|
+
+
+#####返回示例
+```json
+{
+  "success": true,
+  "data": [
+    {
+      "category": {
+        "id": 5,
+        "name": "夏季水果",
+        "ext": null,
+        "created_at": "2015-07-27T14:28:33.000+08:00",
+        "updated_at": "2015-07-27T14:28:33.000+08:00",
+        "deleted_at": null
+      },
+      "goods": []
+    },
+    {
+      "category": {
+        "id": 4,
+        "name": "春季水果",
+        "ext": null,
+        "created_at": "2015-07-27T14:28:29.000+08:00",
+        "updated_at": "2015-07-27T14:28:29.000+08:00",
+        "deleted_at": null
+      },
+      "goods": []
+    },
+    {
+      "category": {
+        "id": 3,
+        "name": "冬季水果",
+        "ext": null,
+        "created_at": "2015-07-27T14:28:22.000+08:00",
+        "updated_at": "2015-07-27T14:28:22.000+08:00",
+        "deleted_at": null
+      },
+      "goods": []
+    },
+    {
+      "category": {
+        "id": 2,
+        "name": "秋季水果",
+        "ext": null,
+        "created_at": "2015-07-27T14:28:17.000+08:00",
+        "updated_at": "2015-07-27T14:28:17.000+08:00",
+        "deleted_at": null
+      },
+      "goods": []
+    },
+    {
+      "category": {
+        "id": 1,
+        "name": "全部",
+        "ext": null,
+        "created_at": "2015-07-27T14:28:10.000+08:00",
+        "updated_at": "2015-07-27T14:28:10.000+08:00",
+        "deleted_at": null
+      },
+      "goods": []
+    }
+  ]
+}
+```
+
+####分类列表
+`GET /api/categories`
+
+##### 参数
+| Key | Required | Type | Description  |
+| :-: |:-:| :-:|:-:|
+|id | true | String| 分类ID |
+
+#####返回示例
+```json
+{
+  "success": true,
+  "data": {
+    "category": {
+      "id": 1,
+      "name": "全部",
+      "ext": null,
+      "created_at": "2015-07-27T14:28:10.000+08:00",
+      "updated_at": "2015-07-27T14:28:10.000+08:00",
+      "deleted_at": null
+    },
+    "goods": []
+  }
+}
+```
+
+
+####商品列表
+`GET /api/goods`
+
+##### 参数
+| Key | Required | Type | Description  |
+| :-: |:-:| :-:|:-:|
+|category_id | true | String| 分类ID |
+
+#####返回示例
+```json
+{
+  "success": true,
+  "data": []
+}
+```
+
+
