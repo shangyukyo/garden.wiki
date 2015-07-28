@@ -157,7 +157,7 @@
 ]
 ```
 
-####分类列表
+####分类详情
 `GET /api/categories`
 
 ##### 参数
@@ -168,18 +168,32 @@
 #####返回示例
 ```json
 {
-  "success": true,
-  "data": {
-    "category": {
+  "id": 1,
+  "name": "全部",
+  "created_at": "2015-07-27T14:28:10.000+08:00",
+  "goods": [
+    {
       "id": 1,
-      "name": "全部",
-      "ext": null,
-      "created_at": "2015-07-27T14:28:10.000+08:00",
-      "updated_at": "2015-07-27T14:28:10.000+08:00",
-      "deleted_at": null
-    },
-    "goods": []
-  }
+      "name": "大苹果",
+      "description": "<img src=\"/assets/kindeditor/plugins/emoticons/images/10.gif\" border=\"0\" alt=\"\" />大苹果",
+      "created_at": "2015-07-27T14:29:03.000+08:00",
+      "updated_at": "2015-07-28T09:47:41.000+08:00",
+      "good_specs": [
+        {
+          "id": 1,
+          "name": "大苹果1号",
+          "description": null,
+          "price": "10.0",
+          "photo_urls": [
+            "http://localhost:3000/uploads/asset/resource/47/shapolang.jpg",
+            "http://localhost:3000/uploads/asset/resource/48/zhuluoji.jpg"
+          ],
+          "created_at": "2015-07-27T20:33:47.000+08:00",
+          "updated_at": "2015-07-27T20:33:47.000+08:00"
+        }
+      ]
+    }
+  ]
 }
 ```
 
