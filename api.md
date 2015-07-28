@@ -149,6 +149,39 @@
 ]
 ```
 
+####创建收获地址
+`POST/api/user_shippings`
+
+##### 参数
+| Key | Required | Type | Description  |
+| :-: |:-:| :-:|:-:|
+|token | true | String| 用户唯一识别码 |
+|default | true | Integer| 是否为默认收获地址 1为默认 0为非默认地址 |
+|province | true | String| 省 |
+|city | true | String| 市 |
+|region| true | String| 区 |
+|address | true | String| 地址 |
+|zip_code | false | String | 邮编 |
+|name | true | String| 收货人|
+|mobile| true | String| 联系电话|
+
+
+
+#####返回示例
+```json
+{
+  "id": 2,
+  "default": 1,
+  "province": "北京市",
+  "city": "市辖区",
+  "region": "东城区",
+  "address": "复兴门大街23号",
+  "zip_code": null,
+  "name": "张灿",
+  "mobile": "13681448040"
+}
+```
+
 ##分类
 
 ####分类列表
