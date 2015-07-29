@@ -207,142 +207,65 @@ schools 节点为学校列表
 ```json
 [
   {
-    "id": 5,
-    "name": "夏季水果",
-    "created_at": "2015-07-27T14:28:33.000+08:00",
-    "goods": []
+    "id": 3,
+    "name": "苹果",
+    "created_at": "2015-07-29T14:32:58.000+08:00",
+    "goods": [
+      {
+        "id": 1,
+        "name": "大苹果",
+        "description": "大苹果大苹果大苹果大苹果大苹果大苹果大苹果",
+        "price": "221.0",
+        "photo_urls": [
+          "http://localhost:3000/uploads/asset/resource/1/8fd5780088d58aad4079e363fafb8070.jpg",
+          "http://localhost:3000/uploads/asset/resource/4/182d804056b7fe645f1609c941fd5c25.jpg"
+        ],
+        "created_at": "2015-07-29T14:34:00.000+08:00",
+        "updated_at": "2015-07-29T14:34:00.000+08:00"
+      }
+    ]
   },
   {
     "id": 4,
-    "name": "春季水果",
-    "created_at": "2015-07-27T14:28:29.000+08:00",
-    "goods": [
-      {
-        "id": 1,
-        "name": "大苹果",
-        "description": "<img src=\"/assets/kindeditor/plugins/emoticons/images/10.gif\" border=\"0\" alt=\"\" />大苹果",
-        "created_at": "2015-07-27T14:29:03.000+08:00",
-        "updated_at": "2015-07-28T09:47:41.000+08:00",
-        "good_specs": [
-          {
-            "id": 1,
-            "name": "大苹果1号",
-            "description": null,
-            "price": "10.0",
-            "photo_urls": [
-              "http://localhost:3000/uploads/asset/resource/47/shapolang.jpg",
-              "http://localhost:3000/uploads/asset/resource/48/zhuluoji.jpg"
-            ],
-            "created_at": "2015-07-27T20:33:47.000+08:00",
-            "updated_at": "2015-07-27T20:33:47.000+08:00"
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "id": 3,
-    "name": "冬季水果",
-    "created_at": "2015-07-27T14:28:22.000+08:00",
+    "name": "香蕉",
+    "created_at": "2015-07-29T14:33:01.000+08:00",
     "goods": []
   },
   {
-    "id": 2,
-    "name": "秋季水果",
-    "created_at": "2015-07-27T14:28:17.000+08:00",
-    "goods": [
-      {
-        "id": 1,
-        "name": "大苹果",
-        "description": "<img src=\"/assets/kindeditor/plugins/emoticons/images/10.gif\" border=\"0\" alt=\"\" />大苹果",
-        "created_at": "2015-07-27T14:29:03.000+08:00",
-        "updated_at": "2015-07-28T09:47:41.000+08:00",
-        "good_specs": [
-          {
-            "id": 1,
-            "name": "大苹果1号",
-            "description": null,
-            "price": "10.0",
-            "photo_urls": [
-              "http://localhost:3000/uploads/asset/resource/47/shapolang.jpg",
-              "http://localhost:3000/uploads/asset/resource/48/zhuluoji.jpg"
-            ],
-            "created_at": "2015-07-27T20:33:47.000+08:00",
-            "updated_at": "2015-07-27T20:33:47.000+08:00"
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "id": 1,
-    "name": "全部",
-    "created_at": "2015-07-27T14:28:10.000+08:00",
-    "goods": [
-      {
-        "id": 1,
-        "name": "大苹果",
-        "description": "<img src=\"/assets/kindeditor/plugins/emoticons/images/10.gif\" border=\"0\" alt=\"\" />大苹果",
-        "created_at": "2015-07-27T14:29:03.000+08:00",
-        "updated_at": "2015-07-28T09:47:41.000+08:00",
-        "good_specs": [
-          {
-            "id": 1,
-            "name": "大苹果1号",
-            "description": null,
-            "price": "10.0",
-            "photo_urls": [
-              "http://localhost:3000/uploads/asset/resource/47/shapolang.jpg",
-              "http://localhost:3000/uploads/asset/resource/48/zhuluoji.jpg"
-            ],
-            "created_at": "2015-07-27T20:33:47.000+08:00",
-            "updated_at": "2015-07-27T20:33:47.000+08:00"
-          }
-        ]
-      }
-    ]
+    "id": 5,
+    "name": "橘子",
+    "created_at": "2015-07-29T14:33:08.000+08:00",
+    "goods": []
   }
 ]
 ```
 
 ####分类详情
-`GET /api/categories`
+`GET /api/categories/:id`  注意:id为分类id 替换下就行 拼接起来
 
 ##### 参数
-| Key | Required | Type | Description  |
-| :-: |:-:| :-:|:-:|
-|id | true | String| 分类ID |
 
 #####返回示例
 ```json
-{
-  "id": 1,
-  "name": "全部",
-  "created_at": "2015-07-27T14:28:10.000+08:00",
-  "goods": [
-    {
-      "id": 1,
-      "name": "大苹果",
-      "description": "<img src=\"/assets/kindeditor/plugins/emoticons/images/10.gif\" border=\"0\" alt=\"\" />大苹果",
-      "created_at": "2015-07-27T14:29:03.000+08:00",
-      "updated_at": "2015-07-28T09:47:41.000+08:00",
-      "good_specs": [
-        {
-          "id": 1,
-          "name": "大苹果1号",
-          "description": null,
-          "price": "10.0",
-          "photo_urls": [
-            "http://localhost:3000/uploads/asset/resource/47/shapolang.jpg",
-            "http://localhost:3000/uploads/asset/resource/48/zhuluoji.jpg"
-          ],
-          "created_at": "2015-07-27T20:33:47.000+08:00",
-          "updated_at": "2015-07-27T20:33:47.000+08:00"
-        }
-      ]
-    }
-  ]
-}
+  {
+    "id": 3,
+    "name": "苹果",
+    "created_at": "2015-07-29T14:32:58.000+08:00",
+    "goods": [
+      {
+        "id": 1,
+        "name": "大苹果",
+        "description": "大苹果大苹果大苹果大苹果大苹果大苹果大苹果",
+        "price": "221.0",
+        "photo_urls": [
+          "http://localhost:3000/uploads/asset/resource/1/8fd5780088d58aad4079e363fafb8070.jpg",
+          "http://localhost:3000/uploads/asset/resource/4/182d804056b7fe645f1609c941fd5c25.jpg"
+        ],
+        "created_at": "2015-07-29T14:34:00.000+08:00",
+        "updated_at": "2015-07-29T14:34:00.000+08:00"
+      }
+    ]
+  }
 ```
 
 
@@ -380,4 +303,3 @@ schools 节点为学校列表
   }
 ]
 ```
-
