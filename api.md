@@ -5,6 +5,41 @@
 }
 `
 
+## 首页
+`GET /api/partitions`
+##### 参数
+| Key | Required | Type | Description  |
+| :-: |:-:| :-:|:-:|
+
+##### 返回示例
+```json
+[
+  {
+    "id": 4,
+    "name": "农场直达",
+    "created_at": "2015-07-29T12:47:36.000+08:00",
+    "goods": [
+      {
+        "id": 5,
+        "name": "大果篮",
+        "description": "大果篮",
+        "price": "222.0",
+        "photo_urls": [
+          "http://localhost:3000/uploads/asset/resource/7/7eca9616477e061609ac5d5b9bcb5d6a.jpg"
+        ],
+        "created_at": "2015-07-29T12:48:57.000+08:00",
+        "updated_at": "2015-07-29T12:48:57.000+08:00"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "name": "新鲜热卖",
+    "created_at": "2015-07-29T12:59:30.000+08:00",
+    "goods": []
+  }
+]
+```
 ## 用户相关接口
 #### 用户登录
 `POST /api/user/login`
