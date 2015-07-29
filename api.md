@@ -171,11 +171,9 @@ schools 节点为学校列表
 | :-: |:-:| :-:|:-:|
 |token | true | String| 用户唯一识别码 |
 |default | true | Integer| 是否为默认收获地址 1为默认 0为非默认地址 |
-|province | true | String| 省 |
-|city | true | String| 市 |
-|region| true | String| 区 |
+|area | false | String| 社区名称 |
+|school | false | String| 学校名称 |
 |address | true | String| 地址 |
-|zip_code | false | String | 邮编 |
 |name | true | String| 收货人|
 |mobile| true | String| 联系电话|
 
@@ -186,9 +184,8 @@ schools 节点为学校列表
 {
   "id": 2,
   "default": 1,
-  "province": "北京市",
-  "city": "市辖区",
-  "region": "东城区",
+  "area": "北京市",
+  "school": "市辖区",
   "address": "复兴门大街23号",
   "zip_code": null,
   "name": "张灿",
