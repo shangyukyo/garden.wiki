@@ -1,3 +1,5 @@
+# HOST: 101.200.197.162
+
 # 接口错误返回信息为 
 `
 {
@@ -6,7 +8,7 @@
 `
 
 ##城市列表
-`GET  /api/cities`
+`GET  /api/cities.json`
 #####无参数
 ```json
 [
@@ -57,7 +59,7 @@
 ```
 
 ## 单一城市查询
-`GET /api/cities/:id` 注意里面的:id 为城市id  替换就行了  
+`GET /api/cities/:id.json` 注意里面的:id 为城市id  替换就行了  
 
 ####返回示例
 
@@ -123,7 +125,7 @@ schools 节点为学校列表
 ```
 ## 用户相关接口
 #### 用户登录
-`POST /api/user/login`
+`POST /api/user/login.json`
 ##### 参数
 | Key | Required | Type | Description  |
 | :-: |:-:| :-:|:-:|
@@ -142,7 +144,7 @@ schools 节点为学校列表
 ```
 
 ####上传头像
-`POST /api/user/upload_avatar`
+`POST /api/user/upload_avatar.json`
 
 ##### 参数
 | Key | Required | Type | Description  |
@@ -164,7 +166,7 @@ schools 节点为学校列表
 
 
 ####创建收获地址
-`POST/api/user_shippings`
+`POST/api/user_shippings.json`
 
 ##### 参数
 | Key | Required | Type | Description  |
@@ -196,7 +198,7 @@ schools 节点为学校列表
 ##分类
 
 ####分类列表
-`GET /api/categories`
+`GET /api/categories.json`
 
 ##### 参数
 | Key | Required | Type | Description  |
@@ -241,7 +243,7 @@ schools 节点为学校列表
 ```
 
 ####分类详情
-`GET /api/categories/:id`  注意:id为分类id 替换下就行 拼接起来
+`GET /api/categories/:id.json`  注意:id为分类id 替换下就行 拼接起来
 
 ##### 参数
 
@@ -270,7 +272,7 @@ schools 节点为学校列表
 
 
 ####商品列表
-`GET /api/goods`
+`GET /api/goods.json`
 
 ##### 参数
 | Key | Required | Type | Description  |
