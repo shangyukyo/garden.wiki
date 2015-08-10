@@ -107,6 +107,8 @@ schools 节点为学校列表
         "name": "大果篮",
         "description": "大果篮",
         "price": "222.0",
+        "unit": "个",
+        "address": "产地",
         "photo_urls": [
           "http://localhost:3000/uploads/asset/resource/7/7eca9616477e061609ac5d5b9bcb5d6a.jpg"
         ],
@@ -172,7 +174,7 @@ schools 节点为学校列表
 | Key | Required | Type | Description  |
 | :-: |:-:| :-:|:-:|
 |token | true | String| 用户唯一识别码 |
-|default | true | Integer| 是否为默认收获地址 1为默认 0为非默认地址 |
+|defaults | true | Integer| 是否为默认收获地址 1为默认 0为非默认地址 |
 |area | false | String| 社区名称 |
 |school | false | String| 学校名称 |
 |address | true | String| 地址 |
@@ -185,7 +187,7 @@ schools 节点为学校列表
 ```json
 {
   "id": 2,
-  "default": 1,
+  "defaults": 1,
   "area": "北京市",
   "school": "市辖区",
   "address": "复兴门大街23号",
@@ -218,6 +220,8 @@ schools 节点为学校列表
         "name": "大苹果",
         "description": "大苹果大苹果大苹果大苹果大苹果大苹果大苹果",
         "price": "221.0",
+        "unit": "个",
+        "address": "产地",
         "photo_urls": [
           "http://localhost:3000/uploads/asset/resource/1/8fd5780088d58aad4079e363fafb8070.jpg",
           "http://localhost:3000/uploads/asset/resource/4/182d804056b7fe645f1609c941fd5c25.jpg"
@@ -259,6 +263,8 @@ schools 节点为学校列表
         "name": "大苹果",
         "description": "大苹果大苹果大苹果大苹果大苹果大苹果大苹果",
         "price": "221.0",
+        "unit": "个",
+        "address": "产地",
         "photo_urls": [
           "http://localhost:3000/uploads/asset/resource/1/8fd5780088d58aad4079e363fafb8070.jpg",
           "http://localhost:3000/uploads/asset/resource/4/182d804056b7fe645f1609c941fd5c25.jpg"
@@ -294,6 +300,8 @@ schools 节点为学校列表
       "name": "大苹果1号",
       "description": null,
       "price": "10.0",
+        "unit": "个",
+        "address": "产地",
       "photo_urls": [
         "http://localhost:3000/uploads/asset/resource/47/shapolang.jpg",
         "http://localhost:3000/uploads/asset/resource/48/zhuluoji.jpg"
