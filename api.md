@@ -331,9 +331,9 @@ schools 节点为学校列表
 
 ``` JSON
 {
-  "id": 7,
+  "id": 9,
   "user_id": 1,
-  "order_no": "201508176194544136",
+  "order_no": "201508178001880314",
   "total_price": "87.0",
   "quantity": 5,
   "status": "pending",
@@ -348,7 +348,8 @@ schools 节点为学校列表
     "name": "kyo",
     "mobile": "13628232321"
   },
-  "created_at": "2015-08-17T11:24:18.109+08:00",
+  "coupon": null,
+  "created_at": "2015-08-17T12:46:01.244+08:00",
   "goods": [
     {
       "id": 2,
