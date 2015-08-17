@@ -324,7 +324,8 @@ schools 节点为学校列表
 | :-: |:-:| :-:|:-:|
 |token | true | String| 用户唯一识别码 |
 |goods_info | true | String| 产品详情 为json格式的 例如  [{"good_id":1,"quantity":2},{"good_id":2,"quantity":3}]  good_id 为产品id  quantity为产品数量 |
-|user_shipping_id | true | String| 收获地址id|
+|user_shipping_id | true | String| 收货地址id|
+|coupon_id | false | String| 优惠券id|
 
 #####返回示例
 
