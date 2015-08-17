@@ -318,11 +318,11 @@ schools 节点为学校列表
 ## 订单
 
 ### 订单状态分为4种 
-| :-: |:-:|
-|pending| 未支付|
-|paid |已经支付|
-|delivering|配送中|
-|finished|已完成|
+
+pending： 未支付
+paid ：已经支付
+delivering ：配送中
+finished ：已完成
 #### 下单
 ` POST /api/orders.json `
 ##### 参数
