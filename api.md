@@ -319,10 +319,10 @@ schools 节点为学校列表
 
 ### 订单状态分为4种 
 
-#### pending： 未支付
-#### paid ：已经支付
-#### delivering ：配送中
-#### finished ：已完成
+##### pending： 未支付
+##### paid ：已经支付
+##### delivering ：配送中
+##### finished ：已完成
 #### 下单
 ` POST /api/orders.json `
 ##### 参数
@@ -387,4 +387,71 @@ schools 节点为学校列表
     }
   ]
 }
+```
+
+#### 订单列表
+
+`GET /api/orders.json`
+##### 参数
+| Key | Required | Type | Description  |
+| :-: |:-:| :-:|:-:|
+|token | true | String| 用户唯一识别码 |
+|status | false | String| 订单状态 用以筛选 pending 为未支付 paid 为已支付 delivering 为配送中  finished 为已完成|
+
+##### 返回示例
+
+``` JSON
+[
+  {
+    "id": 9,
+    "user_id": 1,
+    "order_no": "201508178001880314",
+    "total_price": "87.0",
+    "quantity": 5,
+    "status": "pending",
+    "cover_url": "http://localhost:3000/uploads/asset/resource/3/shapolang.jpg",
+    "shipping": {
+      "id": 4,
+      "user_id": 1,
+      "default": 1,
+      "area": "远洋天地",
+      "school": null,
+      "address": "远洋天地69号楼",
+      "name": "kyo",
+      "mobile": "13628232321"
+    },
+    "coupon": null,
+    "created_at": "2015-08-17T12:46:01.000+08:00",
+    "goods": [
+      {
+        "id": 2,
+        "name": "大苹果1",
+        "description": "但我却地区我的确的确的确去",
+        "description_url": "http://101.200.197.162/api/goods/2/description",
+        "price": "21.0",
+        "unit": "个",
+        "address": "北京朝阳",
+        "photo_urls": [
+          "http://localhost:3000/uploads/asset/resource/3/shapolang.jpg"
+        ],
+        "created_at": "2015-08-10T16:47:49.000+08:00",
+        "updated_at": "2015-08-10T16:47:49.000+08:00"
+      },
+      {
+        "id": 1,
+        "name": "大西瓜1",
+        "description": "的武器的期望",
+        "description_url": "http://101.200.197.162/api/goods/1/description",
+        "price": "12.0",
+        "unit": "500g",
+        "address": "庞各庄",
+        "photo_urls": [
+          "http://localhost:3000/uploads/asset/resource/2/shapolang.jpg"
+        ],
+        "created_at": "2015-08-10T15:39:04.000+08:00",
+        "updated_at": "2015-08-10T16:46:18.000+08:00"
+      }
+    ]
+  }
+]
 ```
