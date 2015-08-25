@@ -165,7 +165,26 @@ schools 节点为学校列表
 }
 ```
 
-
+####收货地址列表
+`GET  /api/user_shippings.json`
+##### 参数
+| Key | Required | Type | Description  |
+| :-: |:-:| :-:|:-:|
+|token | true | String| 用户唯一识别码 |
+#####返回示例
+```json
+[
+  {
+    "id": 4,
+    "defaults": 1,
+    "area": "远洋天地",
+    "school": null,
+    "address": "远洋天地69号楼",
+    "name": "kyo",
+    "mobile": "13628232321"
+  }
+]
+```
 
 ####创建收获地址
 `POST/api/user_shippings.json`
@@ -196,6 +215,38 @@ schools 节点为学校列表
   "mobile": "13681448040"
 }
 ```
+
+
+####编辑收获地址
+`POST /api/user_shippings/:id.json`  # 主要 id 是收货地址id 注意替换
+
+##### 参数
+| Key | Required | Type | Description  |
+| :-: |:-:| :-:|:-:|
+|token | true | String| 用户唯一识别码 |
+|defaults | true | Integer| 是否为默认收获地址 1为默认 0为非默认地址 |
+|area | false | String| 社区名称 |
+|school | false | String| 学校名称 |
+|address | true | String| 地址 |
+|name | true | String| 收货人|
+|mobile| true | String| 联系电话|
+
+
+
+#####返回示例
+```json
+{
+  "id": 2,
+  "defaults": 1,
+  "area": "北京市",
+  "school": "市辖区",
+  "address": "复兴门大街23号",
+  "zip_code": null,
+  "name": "张灿",
+  "mobile": "13681448040"
+}
+```
+
 
 ##分类
 
