@@ -386,32 +386,44 @@ schools 节点为学校列表
 | Key | Required | Type | Description  |
 | :-: |:-:| :-:|:-:|
 |category_id | true | String| 分类ID |
+|by_sales | false | String| 按照销量排序  (只能为desc 或者 asc)  其他值都为不合法的  desc 是从大到小 asc是从小到大 |
+|by_price | false | String| 按照价格排序  (只能为desc 或者 asc)  其他值都为不合法的  desc 是从大到小 asc是从小到大 
 
 #####返回示例
 ```json
 [
   {
-  "id": 1,
-  "name": "大苹果",
-  "description": "<img src=\"/assets/kindeditor/plugins/emoticons/images/10.gif\" border=\"0\" alt=\"\" />大苹果",
-  "created_at": "2015-07-27T14:29:03.000+08:00",
-  "updated_at": "2015-07-28T09:47:41.000+08:00",
-  "good_specs": [
-    {
-      "id": 1,
-      "name": "大苹果1号",
-      "description": null,
-      "price": "10.0",
-        "unit": "个",
-        "address": "产地",
-      "photo_urls": [
-        "http://localhost:3000/uploads/asset/resource/47/shapolang.jpg",
-        "http://localhost:3000/uploads/asset/resource/48/zhuluoji.jpg"
-      ],
-      "created_at": "2015-07-27T20:33:47.000+08:00",
-      "updated_at": "2015-07-27T20:33:47.000+08:00"
-    }
-  ]
+    "id": 7,
+    "name": "大香蕉",
+    "description": "&nbsp;大香蕉大香蕉<br />",
+    "description_url": "http://101.200.197.162/api/goods/7/description",
+    "price": "23.0",
+    "unit": "瓜",
+    "address": "大西北",
+    "photo_urls": [
+      "http://101.200.197.162/uploads/asset/resource/19/8fd5780088d58aad4079e363fafb8070.jpg",
+      "http://101.200.197.162/uploads/asset/resource/20/8f4a78922f9108878d9e7805b248a4b8.jpg",
+      "http://101.200.197.162/uploads/asset/resource/21/1a8325b14919c3a65bf7d3a36492da5c.jpg",
+      "http://101.200.197.162/uploads/asset/resource/22/11a8050154f108fcf5c155961f594002.jpg"
+    ],
+    "created_at": "2015-08-10T17:13:10.000+08:00",
+    "updated_at": "2015-08-10T17:13:10.000+08:00"
+  },
+  {
+    "id": 6,
+    "name": "大鸭梨",
+    "description": "<span style=\"color:#222222;font-family:Menlo, monospace;font-size:16px;line-height:normal;background-color:#FFFFFF;\">http://101.200.197.162/uploads/asset/resource/11/11a8050154f108fcf5c155961f594002.jpg是的撒的撒的盛大的</span>",
+    "description_url": "http://101.200.197.162/api/goods/6/description",
+    "price": "23.0",
+    "unit": "500g",
+    "address": "南极",
+    "photo_urls": [
+      "http://101.200.197.162/uploads/asset/resource/15/shapolang.jpg",
+      "http://101.200.197.162/uploads/asset/resource/16/dc3e4cf61745f508a90509d79e5f4521.jpeg",
+      "http://101.200.197.162/uploads/asset/resource/17/959b3d7880d625824c3b64f9f7fb3055.jpg"
+    ],
+    "created_at": "2015-08-10T17:04:03.000+08:00",
+    "updated_at": "2015-08-10T17:11:08.000+08:00"
   }
 ]
 ```
