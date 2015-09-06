@@ -522,8 +522,7 @@ schools 节点为学校列表
       "photo_urls": [
         "http://localhost:3000/uploads/asset/resource/3/shapolang.jpg"
       ],
-      "created_at": "2015-08-10T16:47:49.000+08:00",
-      "updated_at": "2015-08-10T16:47:49.000+08:00"
+      quantity: 2
     },
     {
       "id": 1,
@@ -536,8 +535,7 @@ schools 节点为学校列表
       "photo_urls": [
         "http://localhost:3000/uploads/asset/resource/2/shapolang.jpg"
       ],
-      "created_at": "2015-08-10T15:39:04.000+08:00",
-      "updated_at": "2015-08-10T16:46:18.000+08:00"
+      quantity: 3
     }
   ]
 }
@@ -653,8 +651,7 @@ schools 节点为学校列表
       "photo_urls": [
         "http://localhost:3000/uploads/asset/resource/3/shapolang.jpg"
       ],
-      "created_at": "2015-08-10T16:47:49.000+08:00",
-      "updated_at": "2015-08-10T16:47:49.000+08:00"
+      quantity: 2
     },
     {
       "id": 1,
@@ -667,9 +664,211 @@ schools 节点为学校列表
       "photo_urls": [
         "http://localhost:3000/uploads/asset/resource/2/shapolang.jpg"
       ],
-      "created_at": "2015-08-10T15:39:04.000+08:00",
-      "updated_at": "2015-08-10T16:46:18.000+08:00"
+      quantity: 3
     }
   ]
 }
+```
+
+#### 订单列表
+
+`GET /api/orders.json`
+
+##### 参数
+| Key | Required | Type | Description  |
+| :-: |:-:| :-:|:-:|
+| token | true | String| 用户唯一识别码 |
+
+##### 返回示例
+``` JSON
+[
+  {
+    "id": 9,
+    "user_id": 1,
+    "order_no": "201508178001880314",
+    "total_price": "87.0",
+    "quantity": 5,
+    "status": "pending",
+    "cover_url": "http://localhost:3000/uploads/asset/resource/3/shapolang.jpg",
+    "shipping": {
+      "id": 4,
+      "user_id": 1,
+      "default": 1,
+      "area": "远洋天地",
+      "school": null,
+      "address": "远洋天地69号楼",
+      "name": "kyo",
+      "mobile": "13628232321"
+    },
+    "coupon": null,
+    "created_at": "2015-08-17T12:46:01.000+08:00",
+    "goods": [
+      {
+        "id": 1,
+        "name": "大西瓜1",
+        "description": "的武器的期望",
+        "price": "12.0",
+        "unit": "500g",
+        "address": "庞各庄",
+        "photo_urls": [
+          "http://localhost:3000/uploads/asset/resource/2/shapolang.jpg"
+        ],
+        "quantity": 2
+      },
+      {
+        "id": 2,
+        "name": "大苹果1",
+        "description": "但我却地区我的确的确的确去",
+        "price": "21.0",
+        "unit": "个",
+        "address": "北京朝阳",
+        "photo_urls": [
+          "http://localhost:3000/uploads/asset/resource/3/shapolang.jpg"
+        ],
+        "quantity": 3
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "user_id": 1,
+    "order_no": "201508178045878405",
+    "total_price": "87.0",
+    "quantity": 5,
+    "status": "pending",
+    "cover_url": "http://localhost:3000/uploads/asset/resource/3/shapolang.jpg",
+    "shipping": {
+      "id": 4,
+      "user_id": 1,
+      "default": 1,
+      "area": "远洋天地",
+      "school": null,
+      "address": "远洋天地69号楼",
+      "name": "kyo",
+      "mobile": "13628232321"
+    },
+    "coupon": null,
+    "created_at": "2015-08-17T12:44:41.000+08:00",
+    "goods": [
+      {
+        "id": 1,
+        "name": "大西瓜1",
+        "description": "的武器的期望",
+        "price": "12.0",
+        "unit": "500g",
+        "address": "庞各庄",
+        "photo_urls": [
+          "http://localhost:3000/uploads/asset/resource/2/shapolang.jpg"
+        ],
+        "quantity": 2
+      },
+      {
+        "id": 2,
+        "name": "大苹果1",
+        "description": "但我却地区我的确的确的确去",
+        "price": "21.0",
+        "unit": "个",
+        "address": "北京朝阳",
+        "photo_urls": [
+          "http://localhost:3000/uploads/asset/resource/3/shapolang.jpg"
+        ],
+        "quantity": 3
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "user_id": 1,
+    "order_no": "201508176194544136",
+    "total_price": "87.0",
+    "quantity": 5,
+    "status": "pending",
+    "cover_url": "http://localhost:3000/uploads/asset/resource/3/shapolang.jpg",
+    "shipping": {
+      "id": 4,
+      "user_id": 1,
+      "default": 1,
+      "area": "远洋天地",
+      "school": null,
+      "address": "远洋天地69号楼",
+      "name": "kyo",
+      "mobile": "13628232321"
+    },
+    "coupon": null,
+    "created_at": "2015-08-17T11:24:18.000+08:00",
+    "goods": [
+      {
+        "id": 1,
+        "name": "大西瓜1",
+        "description": "的武器的期望",
+        "price": "12.0",
+        "unit": "500g",
+        "address": "庞各庄",
+        "photo_urls": [
+          "http://localhost:3000/uploads/asset/resource/2/shapolang.jpg"
+        ],
+        "quantity": 2
+      },
+      {
+        "id": 2,
+        "name": "大苹果1",
+        "description": "但我却地区我的确的确的确去",
+        "price": "21.0",
+        "unit": "个",
+        "address": "北京朝阳",
+        "photo_urls": [
+          "http://localhost:3000/uploads/asset/resource/3/shapolang.jpg"
+        ],
+        "quantity": 3
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "user_id": 1,
+    "order_no": "201508179214739501",
+    "total_price": "87.0",
+    "quantity": 5,
+    "status": "pending",
+    "cover_url": "http://localhost:3000/uploads/asset/resource/3/shapolang.jpg",
+    "shipping": {
+      "id": 4,
+      "user_id": 1,
+      "default": 1,
+      "area": "远洋天地",
+      "school": null,
+      "address": "远洋天地69号楼",
+      "name": "kyo",
+      "mobile": "13628232321"
+    },
+    "coupon": null,
+    "created_at": "2015-08-17T11:23:33.000+08:00",
+    "goods": [
+      {
+        "id": 1,
+        "name": "大西瓜1",
+        "description": "的武器的期望",
+        "price": "12.0",
+        "unit": "500g",
+        "address": "庞各庄",
+        "photo_urls": [
+          "http://localhost:3000/uploads/asset/resource/2/shapolang.jpg"
+        ],
+        "quantity": 2
+      },
+      {
+        "id": 2,
+        "name": "大苹果1",
+        "description": "但我却地区我的确的确的确去",
+        "price": "21.0",
+        "unit": "个",
+        "address": "北京朝阳",
+        "photo_urls": [
+          "http://localhost:3000/uploads/asset/resource/3/shapolang.jpg"
+        ],
+        "quantity": 3
+      }
+    ]
+  }
+]
 ```
