@@ -299,6 +299,31 @@ schools 节点为学校列表
 ```
 
 
+####删除收获地址
+`POST /api/user_shippings/delete.json` 
+
+##### 参数
+| Key | Required | Type | Description  |
+| :-: |:-:| :-:|:-:|
+|token | true | String| 用户唯一识别码 |
+|id | true | Integer| 收货地址id |
+
+
+
+#####返回示例
+```json
+{
+  "id": 2,
+  "defaults": 1,
+  "area": "北京市",
+  "school": "市辖区",
+  "address": "复兴门大街23号",
+  "zip_code": null,
+  "name": "张灿",
+  "mobile": "13681448040"
+}
+```
+
 ##分类
 
 ####分类列表
@@ -667,4 +692,3 @@ schools 节点为学校列表
   ]
 }
 ```
-
