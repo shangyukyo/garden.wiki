@@ -777,18 +777,25 @@ schools 节点为学校列表
 ```JSON
 [
   {
-    "id": 2,
-    "photo_url": "http://101.200.197.162/uploads/poster_asset/resource/25/middle_box.jpg",
-    "good_id": 6,
-    "created_at": "2015-09-08T16:23:59.000+08:00",
-    "updated_at": "2015-09-08T16:23:59.000+08:00"
-  },
-  {
-    "id": 1,
-    "photo_url": "http://101.200.197.162/uploads/poster_asset/resource/24/middle_dddd.png",
-    "good_id": 5,
-    "created_at": "2015-09-08T16:23:45.000+08:00",
-    "updated_at": "2015-09-08T16:23:45.000+08:00"
+    "id": 4,
+    "photo_url": "http://localhost:3000/uploads/poster_asset/resource/17/middle_WB10101815_4.jpg",
+    "good_id": 1,
+    "created_at": "2015-09-08T16:13:39.000+08:00",
+    "updated_at": "2015-09-08T16:13:39.000+08:00",
+    "good": {
+      "id": 1,
+      "name": "大西瓜1",
+      "description": "的武器的期望",
+      "description_url": "http://101.200.197.162/api/goods/1/description",
+      "price": "12.0",
+      "unit": "500g",
+      "address": "庞各庄",
+      "photo_urls": [
+        "http://localhost:3000/uploads/asset/resource/2/shapolang.jpg"
+      ],
+      "created_at": "2015-08-10T15:39:04.000+08:00",
+      "updated_at": "2015-08-10T16:46:18.000+08:00"
+    }
   }
 ]
 ```
