@@ -739,3 +739,30 @@ schools 节点为学校列表
   '大苹果'
 ]
 ```
+
+
+####广告列表
+`GET /api/posters.json`
+
+##### 参数 无
+
+##### 返回示例
+
+```JSON
+[
+  {
+    "id": 2,
+    "photo_url": "http://101.200.197.162/uploads/poster_asset/resource/25/middle_box.jpg",
+    "good_id": 6,
+    "created_at": "2015-09-08T16:23:59.000+08:00",
+    "updated_at": "2015-09-08T16:23:59.000+08:00"
+  },
+  {
+    "id": 1,
+    "photo_url": "http://101.200.197.162/uploads/poster_asset/resource/24/middle_dddd.png",
+    "good_id": 5,
+    "created_at": "2015-09-08T16:23:45.000+08:00",
+    "updated_at": "2015-09-08T16:23:45.000+08:00"
+  }
+]
+```
