@@ -494,6 +494,32 @@ schools 节点为学校列表
 ]
 ```
 
+####商品详情 
+`GET /api/goods/:id.json`  注意 id 替换成商品id
+
+#####参数 无
+
+#####返回示例 
+```JSON
+{
+  "id": 6,
+  "name": "大鸭梨",
+  "description": "<span style=\"color:#222222;font-family:Menlo, monospace;font-size:16px;line-height:normal;background-color:#FFFFFF;\">http://101.200.197.162/uploads/asset/resource/11/11a8050154f108fcf5c155961f594002.jpg是的撒的撒的盛大的</span>",
+  "description_url": "http://101.200.197.162/api/goods/6/description",
+  "price": "23.0",
+  "unit": "500g",
+  "address": "南极",
+  "photo_urls": [
+    "http://101.200.197.162/uploads/asset/resource/15/shapolang.jpg",
+    "http://101.200.197.162/uploads/asset/resource/16/dc3e4cf61745f508a90509d79e5f4521.jpeg",
+    "http://101.200.197.162/uploads/asset/resource/17/959b3d7880d625824c3b64f9f7fb3055.jpg"
+  ],
+  "created_at": "2015-08-10T17:04:03.000+08:00",
+  "updated_at": "2015-08-10T17:11:08.000+08:00"
+}
+```
+
+
 ## 订单
 
 ### 订单状态分为4种 
