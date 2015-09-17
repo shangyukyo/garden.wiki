@@ -151,6 +151,7 @@ schools 节点为学校列表
   {
     "id": 4,
     "name": "农场直达",
+    "photo_url" : "http://101.200.197.162/uploads/asset/resource/19/8fd5780088d58aad4079e363fafb8070.jpg",
     "created_at": "2015-07-29T12:47:36.000+08:00",
     "goods": [
       {
@@ -171,6 +172,7 @@ schools 节点为学校列表
   {
     "id": 5,
     "name": "新鲜热卖",
+    "photo_url" : "http://101.200.197.162/uploads/asset/resource/19/8fd5780088d58aad4079e363fafb8070.jpg",
     "created_at": "2015-07-29T12:59:30.000+08:00",
     "goods": []
   }
@@ -340,6 +342,7 @@ schools 节点为学校列表
   {
     "id": 3,
     "name": "苹果",
+    "photo_url" : "http://101.200.197.162/uploads/asset/resource/19/8fd5780088d58aad4079e363fafb8070.jpg",
     "created_at": "2015-07-29T14:32:58.000+08:00",
     "goods": [
       {
@@ -361,12 +364,14 @@ schools 节点为学校列表
   {
     "id": 4,
     "name": "香蕉",
+    "photo_url" : "http://101.200.197.162/uploads/asset/resource/19/8fd5780088d58aad4079e363fafb8070.jpg",
     "created_at": "2015-07-29T14:33:01.000+08:00",
     "goods": []
   },
   {
     "id": 5,
     "name": "橘子",
+    "photo_url" : "http://101.200.197.162/uploads/asset/resource/19/8fd5780088d58aad4079e363fafb8070.jpg",
     "created_at": "2015-07-29T14:33:08.000+08:00",
     "goods": []
   }
@@ -383,6 +388,7 @@ schools 节点为学校列表
   {
     "id": 3,
     "name": "苹果",
+    "photo_url" : "http://101.200.197.162/uploads/asset/resource/19/8fd5780088d58aad4079e363fafb8070.jpg",
     "created_at": "2015-07-29T14:32:58.000+08:00",
     "goods": [
       {
