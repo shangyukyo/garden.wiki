@@ -164,6 +164,7 @@ schools 节点为学校列表
         "photo_urls": [
           "http://localhost:3000/uploads/asset/resource/7/7eca9616477e061609ac5d5b9bcb5d6a.jpg"
         ],
+        "index_photo_url": "http://101.200.197.162/uploads/asset/resource/33/dddd.png",
         "created_at": "2015-07-29T12:48:57.000+08:00",
         "updated_at": "2015-07-29T12:48:57.000+08:00"
       }
@@ -356,6 +357,7 @@ schools 节点为学校列表
           "http://localhost:3000/uploads/asset/resource/1/8fd5780088d58aad4079e363fafb8070.jpg",
           "http://localhost:3000/uploads/asset/resource/4/182d804056b7fe645f1609c941fd5c25.jpg"
         ],
+        "index_photo_url": "http://101.200.197.162/uploads/asset/resource/33/dddd.png",
         "created_at": "2015-07-29T14:34:00.000+08:00",
         "updated_at": "2015-07-29T14:34:00.000+08:00"
       }
@@ -402,6 +404,7 @@ schools 节点为学校列表
           "http://localhost:3000/uploads/asset/resource/1/8fd5780088d58aad4079e363fafb8070.jpg",
           "http://localhost:3000/uploads/asset/resource/4/182d804056b7fe645f1609c941fd5c25.jpg"
         ],
+        "index_photo_url": "http://101.200.197.162/uploads/asset/resource/33/dddd.png",
         "created_at": "2015-07-29T14:34:00.000+08:00",
         "updated_at": "2015-07-29T14:34:00.000+08:00"
       }
@@ -437,6 +440,7 @@ schools 节点为学校列表
       "http://101.200.197.162/uploads/asset/resource/21/1a8325b14919c3a65bf7d3a36492da5c.jpg",
       "http://101.200.197.162/uploads/asset/resource/22/11a8050154f108fcf5c155961f594002.jpg"
     ],
+    "index_photo_url": "http://101.200.197.162/uploads/asset/resource/33/dddd.png",
     "created_at": "2015-08-10T17:13:10.000+08:00",
     "updated_at": "2015-08-10T17:13:10.000+08:00"
   },
@@ -453,6 +457,7 @@ schools 节点为学校列表
       "http://101.200.197.162/uploads/asset/resource/16/dc3e4cf61745f508a90509d79e5f4521.jpeg",
       "http://101.200.197.162/uploads/asset/resource/17/959b3d7880d625824c3b64f9f7fb3055.jpg"
     ],
+     "index_photo_url": "http://101.200.197.162/uploads/asset/resource/33/dddd.png",
     "created_at": "2015-08-10T17:04:03.000+08:00",
     "updated_at": "2015-08-10T17:11:08.000+08:00"
   }
@@ -480,6 +485,7 @@ schools 节点为学校列表
     "photo_urls": [
       "http://localhost:3000/uploads/asset/resource/3/shapolang.jpg"
     ],
+    "index_photo_url": "http://101.200.197.162/uploads/asset/resource/33/dddd.png",
     "created_at": "2015-08-10T16:47:49.000+08:00",
     "updated_at": "2015-08-10T16:47:49.000+08:00"
   },
@@ -494,6 +500,7 @@ schools 节点为学校列表
     "photo_urls": [
       "http://localhost:3000/uploads/asset/resource/2/shapolang.jpg"
     ],
+    "index_photo_url": "http://101.200.197.162/uploads/asset/resource/33/dddd.png",
     "created_at": "2015-08-10T15:39:04.000+08:00",
     "updated_at": "2015-08-10T16:46:18.000+08:00"
   }
@@ -520,6 +527,7 @@ schools 节点为学校列表
     "http://101.200.197.162/uploads/asset/resource/16/dc3e4cf61745f508a90509d79e5f4521.jpeg",
     "http://101.200.197.162/uploads/asset/resource/17/959b3d7880d625824c3b64f9f7fb3055.jpg"
   ],
+   "index_photo_url": "http://101.200.197.162/uploads/asset/resource/33/dddd.png",
   "created_at": "2015-08-10T17:04:03.000+08:00",
   "updated_at": "2015-08-10T17:11:08.000+08:00"
 }
@@ -799,6 +807,7 @@ schools 节点为学校列表
       "photo_urls": [
         "http://localhost:3000/uploads/asset/resource/2/shapolang.jpg"
       ],
+      "index_photo_url": "http://101.200.197.162/uploads/asset/resource/33/dddd.png",
       "created_at": "2015-08-10T15:39:04.000+08:00",
       "updated_at": "2015-08-10T16:46:18.000+08:00"
     }
