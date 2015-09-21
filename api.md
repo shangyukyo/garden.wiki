@@ -140,7 +140,7 @@ schools 节点为学校列表
 
 
 ## 首页
-`GET /api/partitions`
+`GET /api/partitions.json`
 ##### 参数
 | Key | Required | Type | Description  |
 | :-: |:-:| :-:|:-:|
@@ -179,6 +179,77 @@ schools 节点为学校列表
   }
 ]
 ```
+
+## 首页更多
+`GET /api/partitions/:id.json`    注意替换id
+##### 参数
+| Key | Required | Type | Description  |
+| :-: |:-:| :-:|:-:|
+
+#####返回示例
+```JSON
+{
+  "id": 2,
+  "name": "批发专区",
+  "photo_url": "http://101.200.197.162/uploads/asset/resource/107/____1___.png",
+  "created_at": "2015-07-30T17:02:47.000+08:00",
+  "goods": [
+    {
+      "id": 32,
+      "name": "批发专区1",
+      "description": "批发香蕉",
+      "description_url": "http://101.200.197.162/api/goods/32/description",
+      "price": "40.0",
+      "unit": "斤",
+      "address": "泰国",
+      "photo_urls": [
+        "http://101.200.197.162/uploads/asset/resource/137/____1___.png",
+        "http://101.200.197.162/uploads/asset/resource/139/__4___.png",
+        "http://101.200.197.162/uploads/asset/resource/140/__6___.png"
+      ],
+      "index_photo_url": "http://101.200.197.162/uploads/asset/resource/138/____1___.png",
+      "created_at": "2015-09-20T11:25:13.000+08:00",
+      "updated_at": "2015-09-20T11:25:13.000+08:00"
+    },
+    {
+      "id": 30,
+      "name": "批发专区3",
+      "description": "批发专区3",
+      "description_url": "http://101.200.197.162/api/goods/30/description",
+      "price": "40.0",
+      "unit": "个",
+      "address": "郑州",
+      "photo_urls": [
+        "http://101.200.197.162/uploads/asset/resource/129/____3___.png",
+        "http://101.200.197.162/uploads/asset/resource/130/____3___.png",
+        "http://101.200.197.162/uploads/asset/resource/131/__4___.png"
+      ],
+      "index_photo_url": "http://101.200.197.162/uploads/asset/resource/132/____3___.png",
+      "created_at": "2015-09-20T11:19:01.000+08:00",
+      "updated_at": "2015-09-20T11:19:01.000+08:00"
+    },
+    {
+      "id": 29,
+      "name": "批发专区2",
+      "description": "批发专区2",
+      "description_url": "http://101.200.197.162/api/goods/29/description",
+      "price": "20.0",
+      "unit": "个",
+      "address": "济南",
+      "photo_urls": [
+        "http://101.200.197.162/uploads/asset/resource/125/____2___.png",
+        "http://101.200.197.162/uploads/asset/resource/126/____2___.png",
+        "http://101.200.197.162/uploads/asset/resource/127/__2___.png"
+      ],
+      "index_photo_url": "http://101.200.197.162/uploads/asset/resource/128/____2___.png",
+      "created_at": "2015-09-20T11:18:16.000+08:00",
+      "updated_at": "2015-09-20T11:18:16.000+08:00"
+    }
+  ]
+}
+```
+
+
 ## 用户相关接口
 #### 用户登录
 `POST /api/user/login.json`
