@@ -251,6 +251,23 @@ schools 节点为学校列表
 
 
 ## 用户相关接口
+#### 发送短信验证
+`POST /api/user/send_verfiy_code.json`
+##### 参数
+| Key | Required | Type | Description  |
+| :-: |:-:| :-:|:-:|
+|mobile | true | String| 手机号 |
+
+#####返回示例
+```JSON
+{
+  "success": true,
+  "data": {
+    "send": "ok"
+  }
+}
+```
+
 #### 用户登录
 `POST /api/user/login.json`
 ##### 参数
