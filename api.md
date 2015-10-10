@@ -804,6 +804,27 @@ schools 节点为学校列表
 }
 ```
 
+#### 订单支付
+`POST /api/orders/purchase.json`
+
+##### 参数
+| Key | Required | Type | Description  |
+| :-: |:-:| :-:|:-:|
+| order_no | true | String| 订单编号 |
+
+##### 返回示例
+``` JSON 
+{
+  "id": "201510105747811588",
+  "user_id": 13,
+  "payment_no": "201510105747811588",
+  "subject": "订单支付",
+  "original_amount": "40.0",
+  "gateway": "alipay",
+  "alipay_mobile_securitypay": "service=\"mobile.securitypay.pay\"&_input_charset=\"utf-8\"&partner=\"2088021807444912\"&seller_id=\"2088021807444912\"&payment_type=\"1\"&out_trade_no=\"20150401000-0001\"&notify_url=\"http://101.200.197.162/api/notify/alipay\"&subject=\"subject\"&total_fee=\"0.01\"&body=\"test\"&sign=\"xLKk%2BOoKrskmQYlSpJpM0XpFpeweTL%2FLqULRal0kNfI5so1jjy%2B19JJwHBxuiywUNCqC3qNxzFLNG%2FOtMCOMQ4qgfZgIlRPTSh1LBDivM0cu6Nfk3wjeLZTtc%2F2u%2FlVJa11CV4dUE9wU4YWJUTaYl2t3ywkrmvdvwR8HAReP30E%3D\"&sign_type=\"RSA\""
+}
+```
+
 
 ####优惠券列表
 `GET /api/coupons.json`
