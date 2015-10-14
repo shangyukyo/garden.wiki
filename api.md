@@ -828,6 +828,7 @@ schools 节点为学校列表
 | Key | Required | Type | Description  |
 | :-: |:-:| :-:|:-:|
 | order_no | true | String| 订单编号 |
+| coupon_id | false | Integer| 优惠券id |
 
 ##### 返回示例
 ``` JSON 
