@@ -821,7 +821,7 @@ schools 节点为学校列表
 }
 ```
 
-#### 订单支付
+#### 订单支付宝支付
 `POST /api/orders/purchase.json`
 
 ##### 参数
@@ -843,6 +843,35 @@ schools 节点为学校列表
 }
 ```
 
+#### 订单微信支付
+`POST /api/orders/wechat_purchase.json`
+
+##### 参数
+| Key | Required | Type | Description  |
+| :-: |:-:| :-:|:-:|
+| order_no | true | String| 订单编号 |
+| coupon_id | false | Integer| 优惠券id |
+
+##### 返回示例
+``` JSON 
+{
+  "id": "201510152747423789",
+  "user_id": 7,
+  "payment_no": "201510152747423789",
+  "subject": "订单支付",
+  "original_amount": "174.0",
+  "gateway": "wechat",
+  "wechat_mobile_securitypay": {
+    "appid": "wxe37d6944e2b3f8ab",
+    "partnerid": "1274100101",
+    "package": "Sign=WXPay",
+    "timestamp": "1444901309",
+    "prepayid": "wx20151015172828875f699b900683757604",
+    "noncestr": "e9sdRFT5mhr7SHqy",
+    "sign": "B6EE862528C1E4E972FEEC5095B8E377"
+  }
+}
+```
 
 ####优惠券列表
 `GET /api/coupons.json`
