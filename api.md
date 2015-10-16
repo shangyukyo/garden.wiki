@@ -11,51 +11,36 @@
 `GET  /api/cities.json`
 #####无参数
 ```json
-[
-  {
-    "id": 4,
-    "name": "天津市",
-    "created_at": "2015-07-29T13:56:30.000+08:00",
-    "areas": [
-      {
-        "id": 4,
-        "name": "远洋天地",
-        "created_at": "2015-07-29T14:10:27.000+08:00"
-      }
-    ],
-    "schools": [
-      {
-        "id": 2,
-        "name": "师范小学",
-        "created_at": "2015-07-29T14:01:22.000+08:00"
-      }
-    ]
-  },
-  {
-    "id": 5,
-    "name": "北京市",
-    "created_at": "2015-07-29T13:56:34.000+08:00",
-    "areas": [
-      {
-        "id": 3,
-        "name": "小关北里",
-        "created_at": "2015-07-29T13:54:59.000+08:00"
-      }
-    ],
-    "schools": [
-      {
-        "id": 3,
-        "name": "北京大学",
-        "created_at": "2015-07-29T14:09:10.000+08:00"
-      },
-      {
-        "id": 4,
-        "name": "北京大学",
-        "created_at": "2015-07-29T14:09:25.000+08:00"
-      }
-    ]
-  }
-]
+[{
+  "id": 1,
+  "name": "天津市",
+  "created_at": "2015-10-16T11:00:41.000+08:00",
+  "regions": [
+    {
+      "id": 1,
+      "name": "奶奶区",
+      "created_at": "2015-10-16T11:02:39.000+08:00",
+      "warehouses": [
+        {
+          "id": 1,
+          "name": "第一提货点1",
+          "business_time": "随时1",
+          "address": "我去 我也不知道1",
+          "content": "瞎编的1",
+          "url": "http://www.baidu.com1",
+          "created_at": "2015-10-16T16:36:43.000+08:00"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "爸爸区",
+      "created_at": "2015-10-16T11:03:05.000+08:00",
+      "warehouses": []
+    }
+  ]
+}]
+
 ```
 
 ## 单一城市查询
@@ -63,26 +48,36 @@
 
 ####返回示例
 
-areas 节点为社区列表
-schools 节点为学校列表
+regions 节点为 区/县
+warehouses 节点为提货点
 
 ```json
 {
-  "id": 4,
+  "id": 1,
   "name": "天津市",
-  "created_at": "2015-07-29T13:56:30.000+08:00",
-  "areas": [
+  "created_at": "2015-10-16T11:00:41.000+08:00",
+  "regions": [
     {
-      "id": 4,
-      "name": "远洋天地",
-      "created_at": "2015-07-29T14:10:27.000+08:00"
-    }
-  ],
-  "schools": [
+      "id": 1,
+      "name": "奶奶区",
+      "created_at": "2015-10-16T11:02:39.000+08:00",
+      "warehouses": [
+        {
+          "id": 1,
+          "name": "第一提货点1",
+          "business_time": "随时1",
+          "address": "我去 我也不知道1",
+          "content": "瞎编的1",
+          "url": "http://www.baidu.com1",
+          "created_at": "2015-10-16T16:36:43.000+08:00"
+        }
+      ]
+    },
     {
       "id": 2,
-      "name": "师范小学",
-      "created_at": "2015-07-29T14:01:22.000+08:00"
+      "name": "爸爸区",
+      "created_at": "2015-10-16T11:03:05.000+08:00",
+      "warehouses": []
     }
   ]
 }
@@ -98,41 +93,33 @@ schools 节点为学校列表
 
 ####返回示例
 
-areas 节点为社区列表
-schools 节点为学校列表
-
 ```json
 {
-  "id": 4,
+  "id": 1,
   "name": "天津市",
-  "created_at": "2015-07-31T15:24:50.000+08:00",
-  "areas": [
-    {
-      "id": 2,
-      "name": "河东小区",
-      "created_at": "2015-07-31T15:28:11.000+08:00"
-    },
-    {
-      "id": 4,
-      "name": "南开区",
-      "created_at": "2015-07-31T15:29:04.000+08:00"
-    }
-  ],
-  "schools": [
+  "created_at": "2015-10-16T11:00:41.000+08:00",
+  "regions": [
     {
       "id": 1,
-      "name": "天津师范大学",
-      "created_at": "2015-07-31T15:26:08.000+08:00"
+      "name": "奶奶区",
+      "created_at": "2015-10-16T11:02:39.000+08:00",
+      "warehouses": [
+        {
+          "id": 1,
+          "name": "第一提货点1",
+          "business_time": "随时1",
+          "address": "我去 我也不知道1",
+          "content": "瞎编的1",
+          "url": "http://www.baidu.com1",
+          "created_at": "2015-10-16T16:36:43.000+08:00"
+        }
+      ]
     },
     {
       "id": 2,
-      "name": "天津南开大学",
-      "created_at": "2015-07-31T15:26:26.000+08:00"
-    },
-    {
-      "id": 4,
-      "name": "清华大家",
-      "created_at": "2015-07-31T15:27:01.000+08:00"
+      "name": "爸爸区",
+      "created_at": "2015-10-16T11:03:05.000+08:00",
+      "warehouses": []
     }
   ]
 }
@@ -637,7 +624,8 @@ schools 节点为学校列表
 | :-: |:-:| :-:|:-:|
 |token | true | String| 用户唯一识别码 |
 |goods_info | true | String| 产品详情 为json格式的 例如  [{"good_id":1,"quantity":2},{"good_id":2,"quantity":3}]  good_id 为产品id  quantity为产品数量 |
-|user_shipping_id | true | String| 收货地址id|
+|user_shipping_id | false | String| 收货地址id|
+|warehouse_id | true | String| 提货点id |
 |coupon_id | false | String| 优惠券id|
 
 #####返回示例
@@ -661,6 +649,17 @@ schools 节点为学校列表
     "name": "kyo",
     "mobile": "13628232321"
   },
+  
+  "warehouses": {
+        
+      "id": 1,
+      "name": "第一提货点1",
+      "business_time": "随时1",
+      "address": "我去 我也不知道1",
+      "content": "瞎编的1",
+      "url": "http://www.baidu.com1",
+      "created_at": "2015-10-16T16:36:43.000+08:00"
+   },
   "coupon": null,
   "created_at": "2015-08-17T12:46:01.244+08:00",
   "goods": [
