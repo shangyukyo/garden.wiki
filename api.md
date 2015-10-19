@@ -26,6 +26,7 @@
           "name": "第一提货点1",
           "business_time": "随时1",
           "address": "我去 我也不知道1",
+          "tel": "111111",
           "content": "瞎编的1",
           "url": "http://www.baidu.com1",
           "created_at": "2015-10-16T16:36:43.000+08:00"
@@ -67,6 +68,7 @@ warehouses 节点为提货点
           "name": "第一提货点1",
           "business_time": "随时1",
           "address": "我去 我也不知道1",
+          "tel": "111111",
           "content": "瞎编的1",
           "url": "http://www.baidu.com1",
           "created_at": "2015-10-16T16:36:43.000+08:00"
@@ -109,6 +111,7 @@ warehouses 节点为提货点
           "name": "第一提货点1",
           "business_time": "随时1",
           "address": "我去 我也不知道1",
+          "tel": "111111",
           "content": "瞎编的1",
           "url": "http://www.baidu.com1",
           "created_at": "2015-10-16T16:36:43.000+08:00"
