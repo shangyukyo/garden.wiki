@@ -664,6 +664,7 @@ warehouses 节点为提货点
       "created_at": "2015-10-16T16:36:43.000+08:00"
    },
   "coupon": null,
+  "pick_up_code": null,
   "created_at": "2015-08-17T12:46:01.244+08:00",
   "goods": [
     {
@@ -728,6 +729,7 @@ warehouses 节点为提货点
       "mobile": "13628232321"
     },
     "coupon": null,
+  "pick_up_code": null,
     "created_at": "2015-08-17T12:46:01.000+08:00",
     "goods": [
       {
@@ -791,6 +793,7 @@ warehouses 节点为提货点
     "mobile": "13628232321"
   },
   "coupon": null,
+  "pick_up_code": null,
   "created_at": "2015-08-17T12:46:01.000+08:00",
   "goods": [
     {
