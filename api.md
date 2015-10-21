@@ -274,6 +274,7 @@ warehouses 节点为提货点
   "avatar_url": "http://localhost:3000/uploads/user/avatar/3/shapolang.jpg",
   "avatar_url_thumb": "http://localhost:3000/uploads/user/avatar/3/thumb_shapolang.jpg",
   "used_invite_code": false   #是否使用过邀请码
+  "invite_code" : "021bsda219",
   "created_at": "2015-07-28T10:10:59.000+08:00"
 }
 ```
@@ -295,6 +296,7 @@ warehouses 节点为提货点
   "avatar_url": "http://localhost:3000/uploads/user/avatar/3/shapolang.jpg",
   "avatar_url_thumb": "http://localhost:3000/uploads/user/avatar/3/thumb_shapolang.jpg",
   "used_invite_code": false,   #是否使用过邀请码
+  "invite_code" : "021bsda219",
   "created_at": "2015-07-28T10:10:59.000+08:00"
 }
 ```
@@ -316,6 +318,7 @@ warehouses 节点为提货点
   "avatar_url": "http://localhost:3000/uploads/user/avatar/3/shapolang.jpg",
   "avatar_url_thumb": "http://localhost:3000/uploads/user/avatar/3/thumb_shapolang.jpg",
   "used_invite_code": false,   #是否使用过邀请码
+  "invite_code" : "021bsda219",
   "created_at": "2015-07-28T10:10:59.000+08:00"
 }
 ```
