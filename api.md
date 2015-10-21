@@ -273,6 +273,7 @@ warehouses 节点为提货点
   "private_token": "f1a78264548b491b145eb7a4ebd058b2",
   "avatar_url": "http://localhost:3000/uploads/user/avatar/3/shapolang.jpg",
   "avatar_url_thumb": "http://localhost:3000/uploads/user/avatar/3/thumb_shapolang.jpg",
+  "used_invite_code": false   #是否使用过邀请码
   "created_at": "2015-07-28T10:10:59.000+08:00"
 }
 ```
@@ -293,9 +294,32 @@ warehouses 节点为提货点
   "private_token": "f1a78264548b491b145eb7a4ebd058b2",
   "avatar_url": "http://localhost:3000/uploads/user/avatar/3/shapolang.jpg",
   "avatar_url_thumb": "http://localhost:3000/uploads/user/avatar/3/thumb_shapolang.jpg",
+  "used_invite_code": false,   #是否使用过邀请码
   "created_at": "2015-07-28T10:10:59.000+08:00"
 }
 ```
+
+####使用邀请码
+`POST /api/user/use_invite_code.json`
+
+##### 参数
+| Key | Required | Type | Description  |
+| :-: |:-:| :-:|:-:|
+|token | true | String| 用户唯一识别码 |
+|code | true | string | 邀请码 |
+
+#####返回示例
+```json
+{
+  "mobile": "13888888888",
+  "private_token": "f1a78264548b491b145eb7a4ebd058b2",
+  "avatar_url": "http://localhost:3000/uploads/user/avatar/3/shapolang.jpg",
+  "avatar_url_thumb": "http://localhost:3000/uploads/user/avatar/3/thumb_shapolang.jpg",
+  "used_invite_code": false,   #是否使用过邀请码
+  "created_at": "2015-07-28T10:10:59.000+08:00"
+}
+```
+
 
 ####收货地址列表
 `GET  /api/user_shippings.json`
