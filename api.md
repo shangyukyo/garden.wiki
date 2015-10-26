@@ -26,6 +26,8 @@
           "name": "第一提货点1",
           "business_time": "随时1",
           "address": "我去 我也不知道1",
+          "longitude": "11.111",  #经度 有可能为空
+          "latitude": "2.2222",  #纬度 有可能为空
           "tel": "111111",
           "content": "瞎编的1",
           "url": "http://www.baidu.com1",
@@ -68,6 +70,8 @@ warehouses 节点为提货点
           "name": "第一提货点1",
           "business_time": "随时1",
           "address": "我去 我也不知道1",
+          "longitude": "11.111",  #经度 有可能为空
+          "latitude": "2.2222",  #纬度 有可能为空
           "tel": "111111",
           "content": "瞎编的1",
           "url": "http://www.baidu.com1",
@@ -111,6 +115,8 @@ warehouses 节点为提货点
           "name": "第一提货点1",
           "business_time": "随时1",
           "address": "我去 我也不知道1",
+          "longitude": "11.111",  #经度 有可能为空
+          "latitude": "2.2222",  #纬度 有可能为空
           "tel": "111111",
           "content": "瞎编的1",
           "url": "http://www.baidu.com1",
