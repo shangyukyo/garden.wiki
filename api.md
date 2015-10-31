@@ -739,6 +739,60 @@ warehouses 节点为提货点
 }
 ```
 
+
+#### 订单 再来一份
+`POST /api/orders/clone.json`
+##### 参数
+| Key | Required | Type | Description  |
+| :-: |:-:| :-:|:-:|
+|token | true | String| 用户唯一识别码 |
+|order_no | true | String| 订单编号|
+
+#####返回示例
+```JSON
+{
+  "id": 10,
+  "user_id": 1,
+  "order_no": "201510319149995674",
+  "total_price": "87.0",
+  "quantity": 5,
+  "status": "pending",
+  "cover_url": "http://localhost:3000/uploads/asset/resource/2/shapolang.jpg",
+  "shipping": null,
+  "warehouse": null,
+  "pick_up_code": null,
+  "coupon": null,
+  "created_at": "2015-10-31T12:35:02.196+08:00",
+  "goods": [
+    {
+      "id": 1,
+      "name": "大西瓜1",
+      "description": "的武器的期望",
+      "price": "12.0",
+      "unit": "500g",
+      "address": "庞各庄",
+      "photo_urls": [
+        "http://localhost:3000/uploads/asset/resource/2/shapolang.jpg"
+      ],
+      "quantity": null
+    },
+    {
+      "id": 2,
+      "name": "大苹果1",
+      "description": "但我却地区我的确的确的确去",
+      "price": "21.0",
+      "unit": "个",
+      "address": "北京朝阳",
+      "photo_urls": [
+        "http://localhost:3000/uploads/asset/resource/3/shapolang.jpg"
+      ],
+      "quantity": null
+    }
+  ]
+}
+```
+
+
 #### 订单列表
 
 `GET /api/orders.json`
