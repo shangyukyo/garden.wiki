@@ -747,6 +747,7 @@ warehouses 节点为提货点
 | :-: |:-:| :-:|:-:|
 |token | true | String| 用户唯一识别码 |
 |order_no | true | String| 订单编号|
+|warehouse_id| true | int | 提货点id |
 
 #####返回示例
 ```JSON
