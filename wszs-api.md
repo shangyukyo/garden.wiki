@@ -136,3 +136,123 @@
   "updated_at": "2016-03-16T02:30:24.000Z"
 }
 ```
+
+
+
+## 订单列表
+`GET /api/orders`  
+
+##### 参数
+| Key | Required | Type | Description  |
+| :-: |:-:| :-:|:-:|
+| private_id | true | string | 用户唯一标识码 |
+
+####返回示例
+
+```json
+[
+  {
+    "id": 2,
+    "order_no": "201603161936350347",
+    "name": "zhangc",
+    "address": "avc",
+    "phone": "12121212",
+    "remark": null,
+    "express_no": null,
+    "express_id": null,
+    "total_price": "2.4",
+    "proxy_id": null,
+    "proxy_name": null,
+    "products": [
+      {
+        "product_id": 1,
+        "name": "abc",
+        "count": 1,
+        "price": "1.2"
+      },
+      {
+        "product_id": 5,
+        "name": "abcde",
+        "count": 1,
+        "price": "1.2"
+      }
+    ]
+  },
+  {
+    "id": 1,
+    "order_no": "201603161648671986",
+    "name": "zhangc",
+    "address": "avc",
+    "phone": "12121212",
+    "remark": null,
+    "express_no": null,
+    "express_id": null,
+    "total_price": "2.4",
+    "proxy_id": null,
+    "proxy_name": null,
+    "products": [
+      {
+        "product_id": 1,
+        "name": "abc",
+        "count": 1,
+        "price": "1.2"
+      },
+      {
+        "product_id": 5,
+        "name": "abcde",
+        "count": 1,
+        "price": "1.2"
+      }
+    ]
+  }
+]
+```
+
+## 创建订单
+`POST /api/orders`  
+
+##### 参数
+| Key | Required | Type | Description  |
+| :-: |:-:| :-:|:-:|
+| private_id | true | string | 用户唯一标识码 |
+| name | true | string | 收货人名称 |
+| address | true | string | 收货人地址 |
+| phone | true | string | 收货人电话|
+|remark|false | string|备注|
+| products | true |string | 商品列表 这个比较重要 传的json字符串 例如  [{"product_id":1,"count":1},{"product_id":5,"count":1}]  product_id 是商品id  count是数量 我会做库存计算  |
+| express_no | true | string | 快递单号|
+| express_id | true | string | 快递公司id 例如 yuntong  shentong|
+|total_price| false| float | 订单总金额 可以不传 我会根据商品的价格和数量来计算 |
+|proxy_id | false | string | 预留字段  做代理使用|
+|proxy_name | false | string | 预留字段  做代理使用|
+
+#####返回示例
+```json
+{
+  "id": 2,
+  "order_no": "201603161936350347",
+  "name": "zhangc",
+  "address": "avc",
+  "phone": "12121212",
+  "remark": null,
+  "express_no": null,
+  "express_id": null,
+  "total_price": "2.4",
+  "proxy_id": null,
+  "proxy_name": null,
+  "products": [
+    {
+      "product_id": 1,
+      "name": "abc",
+      "count": 1,
+      "price": "1.2"
+    },
+    {
+      "product_id": 5,
+      "name": "abcde",
+      "count": 1,
+      "price": "1.2"
+    }
+  ]
+}
+```
