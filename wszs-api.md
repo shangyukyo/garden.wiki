@@ -256,3 +256,56 @@
   ]
 }
 ```
+
+
+## 获取快递名称
+##### 参数
+| Key | Required | Type | Description  |
+| :-: |:-:| :-:|:-:|
+|express_no | true | string | 快递号 |
+
+##### 返回示例
+
+```json
+{
+  "comCode": "",
+  "num": "700074134800",
+  "auto": [
+    {
+      "comCode": "huitongkuaidi",
+      "id": "",
+      "noCount": 58456,
+      "noPre": "7000",
+      "startTime": ""
+    },
+    {
+      "comCode": "yuantong",
+      "id": "",
+      "noCount": 32705,
+      "noPre": "7000",
+      "startTime": ""
+    },
+    {
+      "comCode": "jd",
+      "id": "",
+      "noCount": 2391,
+      "noPre": "7000",
+      "startTime": ""
+    },
+    {
+      "comCode": "quanfengkuaidi",
+      "id": "",
+      "noCount": 32,
+      "noPre": "7000",
+      "startTime": ""
+    },
+    {
+      "comCode": "bpostinter",
+      "id": "",
+      "noCount": 19,
+      "noPre": "7000",
+      "startTime": ""
+    }
+  ]
+}
+```
