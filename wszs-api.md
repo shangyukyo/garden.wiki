@@ -259,6 +259,7 @@
 
 
 ## 获取快递名称
+`GET /api/logistic/com_code`
 ##### 参数
 | Key | Required | Type | Description  |
 | :-: |:-:| :-:|:-:|
