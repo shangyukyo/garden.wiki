@@ -310,3 +310,38 @@
   ]
 }
 ```
+
+##获取建议列表
+
+`GET /api/advises`
+
+#####参数(无)
+
+#####返回示例
+
+```json
+[
+  {
+    "id": 1,
+    "content": "abcdefaaa",
+    "created_at": "2016-03-21T02:08:41.000Z"
+  }
+]
+```
+
+##发布建议
+`POST /api/advises`
+##### 参数
+| Key | Required | Type | Description  |
+| :-: |:-:| :-:|:-:|
+|content | true | string | 建议 |
+
+#####返回示例
+
+```json
+{
+  "id": 1,
+  "content": "abcdefaaa",
+  "created_at": "2016-03-21T02:08:41.665Z"
+}
+```
