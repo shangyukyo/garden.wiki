@@ -7,6 +7,23 @@
 }
 `
 
+## 获取版本号
+
+##### 参数
+| Key | Required | Type | Description  |
+| :-: |:-:| :-:|:-:|
+| client_version | false| string |版本号 |
+
+#####返回示例  latest 最新的版本号 
+```json
+{
+  "force_update": false,
+  "message": "",
+  "latest": "1.0.0",
+  "download_url": "http://fir.im/wsxzs"
+}
+```
+
 ##用户登录接口
 `post  /api/users/login`
 ##### 参数
@@ -396,3 +413,4 @@
   }
 ]
 ```
+
