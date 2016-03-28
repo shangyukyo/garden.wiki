@@ -24,22 +24,50 @@
 }
 ```
 
+##发送注册验证码接口
+`get  /api/users/send_regist_code`
+##### 参数
+| Key | Required | Type | Description  |
+| :-: |:-:| :-:|:-:|
+| mobile | true| string |手机号 |
+
+##### 返回示例
+```
+{
+  "success": true
+}
+```
+
+##发送忘记密码 验证码接口
+`get  /api/users/send_forget_password_code`
+##### 参数
+| Key | Required | Type | Description  |
+| :-: |:-:| :-:|:-:|
+| mobile | true| string |手机号 |
+
+##### 返回示例
+```
+{
+  "success": true
+}
+```
+
 ##用户登录接口
 `post  /api/users/login`
 ##### 参数
 | Key | Required | Type | Description  |
 | :-: |:-:| :-:|:-:|
-| email | true| string | 邮箱 |
+| mobile | true| string |手机号 |
 | password | false| string |密码 |
 
 ##### 返回示例
 ```
 {
-  "private_id": "32a8dcf5898dfcb90e5dcd977891c60e",
-  "email": "sdzc10141@163.com",
-  "mobile": "",
-  "created_at": "2016-03-16T02:03:14.000Z",
-  "updated_at": "2016-03-16T02:03:14.000Z"
+  "private_id": "dd74398879aaa86788b55a9ecfb1816b",
+  "email": null,
+  "mobile": "13681448040",
+  "created_at": "2016-03-28T06:43:26.000Z",
+  "updated_at": "2016-03-28T06:50:43.000Z"
 }
 ```
 
@@ -49,8 +77,9 @@
 ##### 参数
 | Key | Required | Type | Description  |
 | :-: |:-:| :-:|:-:|
-| email | true | string | 邮箱 |
-|mobile | false | string |手机号|
+| email | false | string | 邮箱 |
+|mobile | true | string |手机号|
+|code | true | string | 手机验证码 |
 |password | true | string |密码|
 |password_confirmation | true | string |确认密码|
 
@@ -59,11 +88,37 @@
 
 ```json
 {
-  "private_id": "846cd580448f08947a89dab6d1c8e0e6",
-  "email": "abc@test.com",
-  "mobile": "",
-  "created_at": "2016-03-16T03:47:41.567Z",
-  "updated_at": "2016-03-16T03:47:41.567Z"
+  "private_id": "dd74398879aaa86788b55a9ecfb1816b",
+  "email": null,
+  "mobile": "13681448040",
+  "created_at": "2016-03-28T06:43:26.000Z",
+  "updated_at": "2016-03-28T06:50:43.000Z"
+}
+```
+
+
+## 修改密码接口
+`POST  /api/users/change_password`
+
+##### 参数
+| Key | Required | Type | Description  |
+| :-: |:-:| :-:|:-:|
+| email | false | string | 邮箱 |
+|mobile | true | string |手机号|
+|code | true | string | 手机验证码 |
+|password | true | string |密码|
+|password_confirmation | true | string |确认密码|
+
+
+####返回示例
+
+```json
+{
+  "private_id": "dd74398879aaa86788b55a9ecfb1816b",
+  "email": null,
+  "mobile": "13681448040",
+  "created_at": "2016-03-28T06:43:26.000Z",
+  "updated_at": "2016-03-28T06:50:43.000Z"
 }
 ```
 
