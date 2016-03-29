@@ -8,7 +8,7 @@
 `
 
 ## 获取版本号
-
+`get  /api/client_version/index`
 ##### 参数
 | Key | Required | Type | Description  |
 | :-: |:-:| :-:|:-:|
