@@ -97,6 +97,46 @@
 ```
 
 
+##用户关注好友接口
+`post  /api/users/follow`
+##### 参数
+| Key | Required | Type | Description  |
+| :-: |:-:| :-:|:-:|
+| private_id | true| string |用户唯一id |
+| to_user_mobile | true| string | 被关注人的手机号 |
+
+##### 返回示例
+```
+  {
+    "private_id": "3b55f21bbd4c651d8f120bef64664cab",
+    "email": "abc@test.com",
+    "mobile": "",
+    "created_at": "2016-03-16T15:23:00.000+08:00",
+    "updated_at": "2016-03-16T15:23:00.000+08:00"
+  }
+```
+
+##用户好友列表接口
+`get  /api/users/friends`
+##### 参数
+| Key | Required | Type | Description  |
+| :-: |:-:| :-:|:-:|
+| private_id | true| string |用户唯一id |
+
+##### 返回示例
+```
+[
+  {
+    "private_id": "3b55f21bbd4c651d8f120bef64664cab",
+    "email": "abc@test.com",
+    "mobile": "",
+    "created_at": "2016-03-16T15:23:00.000+08:00",
+    "updated_at": "2016-03-16T15:23:00.000+08:00"
+  }
+]
+```
+
+
 ## 修改密码接口
 `POST  /api/users/change_password`
 
