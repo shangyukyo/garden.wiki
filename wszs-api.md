@@ -258,14 +258,18 @@
 | Key | Required | Type | Description  |
 | :-: |:-:| :-:|:-:|
 | private_id | true | string | 用户唯一标识码 |
+| status | true | string |  订单状态 pending 为待处理  finished 为已处理| 
 
 ####返回示例
+
+##返回的status 有三种情况  pending  pending_delivery delivering    分别为 新创建订单  待发货订单  已发货订单
 
 ```json
 [
   {
     "id": 2,
     "order_no": "201603161936350347",
+    "status": "pending",
     "name": "zhangc",
     "address": "avc",
     "phone": "12121212",
@@ -277,13 +281,13 @@
     "proxy_name": null,
     "products": [
       {
-        "product_id": 1,
+        "id": 1,
         "name": "abc",
         "count": 1,
         "price": "1.2"
       },
       {
-        "product_id": 5,
+        "id": 5,
         "name": "abcde",
         "count": 1,
         "price": "1.2"
@@ -343,6 +347,7 @@
 {
   "id": 2,
   "order_no": "201603161936350347",
+  "status" : "pending",
   "name": "zhangc",
   "address": "avc",
   "phone": "12121212",
@@ -508,4 +513,3 @@
   }
 ]
 ```
-
