@@ -331,7 +331,7 @@
 | address | true | string | 收货人地址 |
 | phone | true | string | 收货人电话|
 |remark|false | string|备注|
-| products | true |string | 商品列表 这个比较重要 传的json字符串 例如  [{"product_id":1,"count":1},{"product_id":5,"count":1}]  product_id 是商品id  count是数量 我会做库存计算  |
+| products | true |string | 商品列表 这个比较重要 传的json字符串 例如  [{"id":1,"count":1},{"id":5,"count":1}]  product_id 是商品id  count是数量 我会做库存计算  |
 | express_no | true | string | 快递单号|
 | express_id | true | string | 快递公司id 例如 yuntong  shentong|
 |total_price| false| float | 订单总金额 可以不传 我会根据商品的价格和数量来计算 |
