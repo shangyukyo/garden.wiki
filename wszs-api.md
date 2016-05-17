@@ -250,6 +250,48 @@
 ```
 
 
+##分享(指派)订单
+`POST /api/orders/share`
+##### 参数
+| Key | Required | Type | Description  |
+| :-: |:-:| :-:|:-:|
+| private_id | true | string | 用户唯一标识码 |
+| target_private_id | true | string |  对象用户的唯一标识码 | 
+| order_no | true | string |  订单编号 | 
+
+##### 返回示例
+
+```json
+  {
+    "id": 2,
+    "order_no": "201603161936350347",
+    "status": "pending",
+    "name": "zhangc",
+    "address": "avc",
+    "phone": "12121212",
+    "remark": null,
+    "express_no": null,
+    "express_id": null,
+    "total_price": "2.4",
+    "proxy_id": null,
+    "proxy_name": null,
+    "products": [
+      {
+        "id": 1,
+        "name": "abc",
+        "count": 1,
+        "price": "1.2"
+      },
+      {
+        "id": 5,
+        "name": "abcde",
+        "count": 1,
+        "price": "1.2"
+      }
+    ]
+  }
+```
+
 
 ## 订单列表
 `GET /api/orders`  
