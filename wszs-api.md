@@ -301,6 +301,9 @@
 | order_no | true | string |  订单编号 | 
 |express_id| true|string| 快递名称id |
 |express_no| true|string| 快递单号 |
+|shipper_name| false|string| 发货人姓名 |
+|shipper_address| false|string| 发货人地址 |
+|shipper_mobile| false|string| 发货人联系电话 |
 
 ##### 返回示例
 
@@ -330,7 +333,10 @@
         "name": "abcde",
         "count": 1,
         "price": "1.2"
-      }
+      }，
+     "shipper_name": '',
+     "shipper_address": '',    
+     "shipper_mobile": ''
     ]
   }
 ```
@@ -375,7 +381,10 @@
         "name": "abcde",
         "count": 1,
         "price": "1.2"
-      }
+      },
+     "shipper_name": '',
+     "shipper_address": '',    
+     "shipper_mobile": ''
     ]
   },
   {
@@ -402,7 +411,10 @@
         "name": "abcde",
         "count": 1,
         "price": "1.2"
-      }
+      },
+     "shipper_name": '',
+     "shipper_address": '',    
+     "shipper_mobile": ''
     ]
   }
 ]
@@ -425,6 +437,10 @@
 |total_price| false| float | 订单总金额 可以不传 我会根据商品的价格和数量来计算 |
 |proxy_id | false | string | 预留字段  做代理使用|
 |proxy_name | false | string | 预留字段  做代理使用|
+|shipper_name| false|string| 发货人姓名 |
+|shipper_address| false|string| 发货人地址 |
+|shipper_mobile| false|string| 发货人联系电话 |
+
 
 #####返回示例
 ```json
@@ -453,7 +469,10 @@
       "name": "abcde",
       "count": 1,
       "price": "1.2"
-    }
+    },
+     "shipper_name": '',
+     "shipper_address": '',    
+     "shipper_mobile": ''
   ]
 }
 ```
