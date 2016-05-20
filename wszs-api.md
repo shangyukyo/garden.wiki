@@ -97,6 +97,27 @@
 ```
 
 
+## 搜索好友接口
+`GET  /api/users/search`
+##### 参数
+| Key | Required | Type | Description  |
+| :-: |:-:| :-:|:-:|
+| mobile | true| string | 手机号 |
+
+##### 返回示例
+```
+[
+  {
+    "private_id": "3b55f21bbd4c651d8f120bef64664cab",
+    "email": "abc@test.com",
+    "mobile": "",
+    "created_at": "2016-03-16T15:23:00.000+08:00",
+    "updated_at": "2016-03-16T15:23:00.000+08:00"
+  }
+]
+```
+
+
 ##用户关注好友接口
 `post  /api/users/follow`
 ##### 参数
