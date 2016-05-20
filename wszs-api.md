@@ -102,7 +102,7 @@
 ##### 参数
 | Key | Required | Type | Description  |
 | :-: |:-:| :-:|:-:|
-| mobile | true| string | 手机号 |
+| keyword | true| string | 关键字 |
 
 ##### 返回示例
 ```
@@ -111,10 +111,37 @@
     "private_id": "3b55f21bbd4c651d8f120bef64664cab",
     "email": "abc@test.com",
     "mobile": "",
+    "nickname" : "",
+    "signing" : "",
+    "avatar" : "",
     "created_at": "2016-03-16T15:23:00.000+08:00",
     "updated_at": "2016-03-16T15:23:00.000+08:00"
   }
 ]
+```
+
+##修改用户信息接口
+`post  /api/users/update_info`
+##### 参数
+| Key | Required | Type | Description  |
+| :-: |:-:| :-:|:-:|
+| private_id | true| string |用户唯一id |
+| nickname | false| string | 昵称 |
+|signing | false| string |个性签名 |
+
+
+##### 返回示例
+```
+  {
+    "private_id": "3b55f21bbd4c651d8f120bef64664cab",
+    "email": "abc@test.com",
+    "mobile": "",
+    "nickname" : "",
+    "signing" : "",
+    "avatar" : "",
+    "created_at": "2016-03-16T15:23:00.000+08:00",
+    "updated_at": "2016-03-16T15:23:00.000+08:00"
+  }
 ```
 
 
@@ -132,6 +159,9 @@
     "private_id": "3b55f21bbd4c651d8f120bef64664cab",
     "email": "abc@test.com",
     "mobile": "",
+    "nickname" : "",
+    "signing" : "",
+    "avatar" : "",
     "created_at": "2016-03-16T15:23:00.000+08:00",
     "updated_at": "2016-03-16T15:23:00.000+08:00"
   }
@@ -151,6 +181,9 @@
     "private_id": "3b55f21bbd4c651d8f120bef64664cab",
     "email": "abc@test.com",
     "mobile": "",
+    "nickname" : "",
+    "signing" : "",
+    "avatar" : "",
     "created_at": "2016-03-16T15:23:00.000+08:00",
     "updated_at": "2016-03-16T15:23:00.000+08:00"
   }
