@@ -438,39 +438,21 @@
       },
      "shipper_name": '',
      "shipper_address": '',    
-     "shipper_mobile": ''
+     "shipper_mobile": ''，
+     
+     "who_share" :   {
+          "private_id": "3b55f21bbd4c651d8f120bef64664cab",
+          "email": "abc@test.com",
+          "mobile": "",
+          "nickname" : "",
+          "signing" : "",
+          "avatar" : "",
+          "created_at": "2016-03-16T15:23:00.000+08:00",
+          "updated_at": "2016-03-16T15:23:00.000+08:00"
+       }
     ]
   },
-  {
-    "id": 1,
-    "order_no": "201603161648671986",
-    "name": "zhangc",
-    "address": "avc",
-    "phone": "12121212",
-    "remark": null,
-    "express_no": null,
-    "express_id": null,
-    "total_price": "2.4",
-    "proxy_id": null,
-    "proxy_name": null,
-    "products": [
-      {
-        "product_id": 1,
-        "name": "abc",
-        "count": 1,
-        "price": "1.2"
-      },
-      {
-        "product_id": 5,
-        "name": "abcde",
-        "count": 1,
-        "price": "1.2"
-      },
-     "shipper_name": '',
-     "shipper_address": '',    
-     "shipper_mobile": ''
-    ]
-  }
+  
 ]
 ```
 
