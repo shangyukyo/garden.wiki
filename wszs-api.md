@@ -59,6 +59,8 @@
 | :-: |:-:| :-:|:-:|
 | mobile | true| string |手机号 |
 | password | false| string |密码 |
+| jpush_register_id | true| string |极光推送register id|
+| device_os | true| string | 客户端类型 android或者  ios|
 
 ##### 返回示例
 ```
